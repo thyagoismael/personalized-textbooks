@@ -1,0 +1,465 @@
+{
+ "meta": {
+  "title": "Photovoltaic Technology and Power Systems Knowledge Graph",
+  "description": "Practical PV and power-systems course. Each node is about 2 weeks. Prerequisites form a DAG; cross-course prerequisite knowledge is referenced via hidden_files/shared-nodes.json, never duplicated.",
+  "format_version": 1,
+  "language": "en",
+  "level": "practical undergraduate",
+  "node_size_guideline": "about 2 weeks of study per node",
+  "status": "graph-complete-pdfs-pending-burn-2026-12-24",
+  "labels": "PV-001… in graph order; shared nodes keep a label for the poster but get no PDF",
+  "format": {
+   "edges": "derived from prerequisites",
+   "node_fields": {
+    "category": "section name",
+    "description": "1-3 sentences",
+    "estimated_weeks": "number, usually 2",
+    "id": "kebab-case unique id",
+    "prerequisites": "PV node ids that must be completed first",
+    "title": "short topic title",
+    "topics_covered": "subtopics/skills"
+   }
+  }
+ },
+ "nodes": [
+  {
+   "id": "pv-solar-resource",
+   "title": "Solar Resource and Sun Geometry",
+   "category": "Solar Resource",
+   "description": "Where the energy comes from: irradiance, spectrum, sun path, shading, and how much energy a site actually receives across a year.",
+   "topics_covered": [
+    "irradiance and insolation",
+    "air mass and spectrum",
+    "sun path, tilt and azimuth",
+    "shading analysis",
+    "peak sun hours",
+    "solar resource data sources"
+   ],
+   "prerequisites": [],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-light-semiconductors",
+   "title": "Light and Semiconductors (shared)",
+   "category": "Cell Physics",
+   "description": "Shared node: photons, band gaps, doping and p-n junctions are already covered by the physics course; no separate PDF is built.",
+   "topics_covered": [
+    "photons and band gaps",
+    "doping",
+    "p-n junction",
+    "carrier generation and recombination"
+   ],
+   "prerequisites": [],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-cell-physics",
+   "title": "The Photovoltaic Cell",
+   "category": "Cell Physics",
+   "description": "How a solar cell converts light to electricity: absorption, charge separation, losses, and why efficiency has limits.",
+   "topics_covered": [
+    "absorption and quantum efficiency",
+    "open-circuit voltage",
+    "short-circuit current",
+    "fill factor",
+    "loss mechanisms",
+    "efficiency limits",
+    "cell technologies compared"
+   ],
+   "prerequisites": [
+    "pv-solar-resource",
+    "pv-light-semiconductors"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-iv-curves",
+   "title": "I-V Curves and the Cell Model",
+   "category": "Cell Physics",
+   "description": "Reading and modelling the current-voltage curve: equivalent circuit, temperature and irradiance effects, datasheets.",
+   "topics_covered": [
+    "I-V and P-V curves",
+    "single-diode model",
+    "series and shunt resistance",
+    "temperature coefficients",
+    "datasheet parameters",
+    "measuring a curve safely"
+   ],
+   "prerequisites": [
+    "pv-cell-physics"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-modules-arrays",
+   "title": "Modules, Strings and Arrays",
+   "category": "Modules and Arrays",
+   "description": "From cells to a field of modules: series/parallel strings, mismatch, bypass diodes, hot spots and array layout.",
+   "topics_covered": [
+    "module construction",
+    "series and parallel strings",
+    "mismatch and shading losses",
+    "bypass and blocking diodes",
+    "hot spots",
+    "array voltage windows"
+   ],
+   "prerequisites": [
+    "pv-iv-curves"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-dc-circuits-applied",
+   "title": "DC Circuits for PV (shared)",
+   "category": "Modules and Arrays",
+   "description": "Shared node: Kirchhoff laws, power, and DC network analysis are already covered by the physics course; PV PDFs reference it instead of rebuilding it.",
+   "topics_covered": [
+    "Kirchhoff laws",
+    "power and energy",
+    "voltage drop",
+    "network analysis"
+   ],
+   "prerequisites": [],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-batteries",
+   "title": "Batteries and Electrochemistry",
+   "category": "Storage",
+   "description": "How batteries store energy: lead-acid and lithium families, capacity, C-rate, depth of discharge, ageing.",
+   "topics_covered": [
+    "electrochemical cells",
+    "lead-acid vs lithium iron phosphate",
+    "capacity and C-rate",
+    "depth of discharge and cycle life",
+    "charging stages",
+    "ageing and temperature"
+   ],
+   "prerequisites": [
+    "pv-dc-circuits-applied"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-charge-controllers-mppt",
+   "title": "Charge Controllers and MPPT",
+   "category": "Power Electronics",
+   "description": "Keeping batteries charged and panels at their best point: PWM vs MPPT, tracking algorithms, controller sizing.",
+   "topics_covered": [
+    "PWM vs MPPT",
+    "maximum power point tracking algorithms",
+    "controller ratings",
+    "battery charging profiles",
+    "oversizing and clipping"
+   ],
+   "prerequisites": [
+    "pv-modules-arrays",
+    "pv-batteries"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-inverters",
+   "title": "Inverters and Power Electronics",
+   "category": "Power Electronics",
+   "description": "Turning DC into AC: switching, PWM, filtering, efficiency, grid-tie vs off-grid inverters, hybrid units.",
+   "topics_covered": [
+    "switching converters",
+    "PWM and filtering",
+    "inverter topologies",
+    "efficiency curves",
+    "grid-tie, off-grid and hybrid inverters",
+    "anti-islanding concept"
+   ],
+   "prerequisites": [
+    "pv-modules-arrays"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-ac-power",
+   "title": "AC Power: Single and Three Phase",
+   "category": "Power Systems",
+   "description": "Real, reactive and apparent power, power factor, three-phase systems, and what the grid expects from a generator.",
+   "topics_covered": [
+    "real/reactive/apparent power",
+    "power factor",
+    "single vs three phase",
+    "neutral and imbalance",
+    "harmonics intro"
+   ],
+   "prerequisites": [
+    "pv-inverters"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-transformers-grid",
+   "title": "Transformers and the Grid",
+   "category": "Power Systems",
+   "description": "Transformers, distribution networks, voltage levels, and how a rooftop system interacts with the utility grid.",
+   "topics_covered": [
+    "transformer operation and losses",
+    "distribution voltage levels",
+    "grid impedance",
+    "voltage rise from export",
+    "fault levels intro"
+   ],
+   "prerequisites": [
+    "pv-ac-power"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-wiring-protection",
+   "title": "Wiring, Protection and Grounding",
+   "category": "Installation and Safety",
+   "description": "Cables, voltage drop, fuses, breakers, surge protection, earthing and lightning awareness for PV systems.",
+   "topics_covered": [
+    "cable sizing and voltage drop",
+    "fuses and DC breakers",
+    "surge protection devices",
+    "earthing systems",
+    "lightning protection awareness",
+    "connectors and terminations"
+   ],
+   "prerequisites": [
+    "pv-modules-arrays",
+    "pv-ac-power"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-architectures",
+   "title": "System Architectures",
+   "category": "System Design",
+   "description": "Grid-tie, off-grid and hybrid topologies compared: what each part does, when each architecture wins, failure modes.",
+   "topics_covered": [
+    "grid-tie systems",
+    "off-grid systems",
+    "hybrid systems",
+    "AC vs DC coupling",
+    "backup and critical loads"
+   ],
+   "prerequisites": [
+    "pv-charge-controllers-mppt",
+    "pv-inverters",
+    "pv-batteries"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-load-audit",
+   "title": "Load Audit and Energy Demand",
+   "category": "System Design",
+   "description": "Measuring what a building actually consumes: load profiles, peak demand, energy vs power, efficiency first.",
+   "topics_covered": [
+    "energy vs power",
+    "load profiles",
+    "peak demand",
+    "measuring consumption",
+    "efficiency before generation"
+   ],
+   "prerequisites": [
+    "pv-ac-power"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-sizing",
+   "title": "Sizing a Real System",
+   "category": "System Design",
+   "description": "End-to-end sizing: array, inverter, battery bank and cables for a stated load, site and budget, with margins stated.",
+   "topics_covered": [
+    "array sizing from insolation",
+    "inverter sizing",
+    "battery bank sizing",
+    "autonomy days",
+    "loss budgeting",
+    "worked designs: small, medium, backup"
+   ],
+   "prerequisites": [
+    "pv-architectures",
+    "pv-load-audit",
+    "pv-wiring-protection"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-mounting-site",
+   "title": "Mounting, Structures and Site",
+   "category": "Installation and Safety",
+   "description": "Roof and ground mounting, wind and weight loads, orientation trade-offs, roof condition and access.",
+   "topics_covered": [
+    "mounting types",
+    "wind and dead loads",
+    "tilt/orientation trade-offs",
+    "roof assessment",
+    "cable routing and weatherproofing"
+   ],
+   "prerequisites": [
+    "pv-solar-resource",
+    "pv-sizing"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-installation",
+   "title": "Installation and Commissioning",
+   "category": "Installation and Safety",
+   "description": "The installation sequence and commissioning tests, at awareness level: what is done, in what order, and what must be verified before energising.",
+   "topics_covered": [
+    "installation sequence",
+    "polarity and continuity checks",
+    "insulation testing concept",
+    "commissioning checklist",
+    "documentation and labelling"
+   ],
+   "prerequisites": [
+    "pv-mounting-site",
+    "pv-wiring-protection"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-safety-codes",
+   "title": "Safety, Codes and NR-10 Awareness",
+   "category": "Installation and Safety",
+   "description": "Electrical safety culture and the Brazilian regulatory frame at awareness level: what NR-10 and installation standards demand, and where qualified professionals are required. No live-mains work instructions.",
+   "topics_covered": [
+    "shock and arc hazards",
+    "lockout/tagout concept",
+    "NR-10 scope and training levels",
+    "installation standards landscape",
+    "when a qualified professional is mandatory"
+   ],
+   "prerequisites": [
+    "pv-installation"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-grid-connection",
+   "title": "Grid Connection and Net Metering (Brazil)",
+   "category": "Power Systems",
+   "description": "How distributed generation connects in Brazil in generic terms: compensation of exported energy, utility process, meter and protection requirements.",
+   "topics_covered": [
+    "distributed generation rules overview",
+    "energy compensation (net metering)",
+    "utility approval process",
+    "bidirectional metering",
+    "protection requirements"
+   ],
+   "prerequisites": [
+    "pv-transformers-grid",
+    "pv-architectures"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-economics",
+   "title": "Economics and Payback",
+   "category": "Economics",
+   "description": "What a system costs and returns: capex, tariffs, payback, net present value, degradation and replacement costs, generic Brazilian terms.",
+   "topics_covered": [
+    "system cost breakdown",
+    "tariffs and compensation value",
+    "simple payback",
+    "NPV and discounting",
+    "degradation and replacements",
+    "sensitivity to assumptions"
+   ],
+   "prerequisites": [
+    "pv-sizing",
+    "pv-grid-connection"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-monitoring-data",
+   "title": "Monitoring and Data (shared)",
+   "category": "Operation",
+   "description": "Shared node: measurement, error handling and data analysis are already covered by the physics course; PV PDFs reference it.",
+   "topics_covered": [
+    "measurement uncertainty",
+    "logging and time series",
+    "performance ratio"
+   ],
+   "prerequisites": [],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-maintenance",
+   "title": "Maintenance and Troubleshooting",
+   "category": "Operation",
+   "description": "Keeping a system producing: cleaning, inspection, fault finding with a multimeter at safe points, common failures.",
+   "topics_covered": [
+    "soiling and cleaning",
+    "visual inspection routine",
+    "fault-finding method",
+    "common failure modes",
+    "when to call a professional"
+   ],
+   "prerequisites": [
+    "pv-installation",
+    "pv-monitoring-data"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-storage-design",
+   "title": "Storage System Design and BMS",
+   "category": "Storage",
+   "description": "Designing storage properly: battery management systems, balancing, thermal limits, hybrid inverter integration, safety.",
+   "topics_covered": [
+    "BMS functions",
+    "cell balancing",
+    "thermal management",
+    "hybrid integration",
+    "storage safety and siting"
+   ],
+   "prerequisites": [
+    "pv-batteries",
+    "pv-architectures"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-power-quality",
+   "title": "Power Quality and Mini-Grids",
+   "category": "Power Systems",
+   "description": "Beyond one rooftop: voltage/frequency control, harmonics, protection coordination, and how mini-grids stay stable.",
+   "topics_covered": [
+    "voltage and frequency control",
+    "harmonics and distortion",
+    "protection coordination",
+    "mini-grid stability",
+    "diesel/PV hybrid concept"
+   ],
+   "prerequisites": [
+    "pv-transformers-grid",
+    "pv-storage-design"
+   ],
+   "estimated_weeks": 2
+  },
+  {
+   "id": "pv-capstone",
+   "title": "Capstone: Design, Justify, Review",
+   "category": "Capstone",
+   "description": "A complete design for a stated site and load: sizing, components, wiring plan, economics, risks, and a critical review of the choices.",
+   "topics_covered": [
+    "full system design",
+    "component selection justified",
+    "economics summary",
+    "risk and failure review",
+    "presentation of the design"
+   ],
+   "prerequisites": [
+    "pv-economics",
+    "pv-maintenance",
+    "pv-power-quality"
+   ],
+   "estimated_weeks": 2
+  }
+ ]
+}

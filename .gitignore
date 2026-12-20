@@ -1,0 +1,13 @@
+LEARNER-PROFILE.md
+*-evaluation-grading.md
+answers/
+drive-files.json
+*.log
+*-qr.png
+__pycache__/
+.venv/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# Internal bookkeeping — never publish
+PROGRESS.md

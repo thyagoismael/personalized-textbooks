@@ -1,0 +1,1845 @@
+{
+  "meta": {
+    "description": "Undergraduate-level physics knowledge graph (DAG) for self-study with AI. Each node is sized at about 2 weeks of study and digestion. Prerequisites form a directed acyclic graph: a node can only be studied after all of its prerequisites.",
+    "format": {
+      "edges": "derived from prerequisites: prerequisite -> node. Do not store a separate edges list; the import software should build edges from prerequisites.",
+      "node_fields": {
+        "category": "section name",
+        "description": "what the topic covers, in 1-3 sentences",
+        "estimated_weeks": "number, usually 2",
+        "id": "kebab-case unique id, prefixed by its section, e.g. math-calculus-1",
+        "prerequisites": "list of node ids that must be completed first; empty list means no prerequisite",
+        "title": "short topic title",
+        "topics_covered": "list of subtopics / skills learned"
+      },
+      "nodes": "array of topic nodes"
+    },
+    "format_version": 1,
+    "language": "en",
+    "level": "undergraduate",
+    "node_size_guideline": "about 2 weeks of study per node",
+    "sections_completed": [
+      "mathematics-foundations",
+      "classical-mechanics-1",
+      "classical-mechanics-2",
+      "oscillations-waves-acoustics",
+      "thermodynamics",
+      "statistical-mechanics",
+      "electromagnetism-1",
+      "electromagnetism-2",
+      "optics",
+      "quantum-mechanics-1",
+      "quantum-mechanics-2",
+      "special-relativity",
+      "general-relativity-intro",
+      "atomic-molecular-solid-state",
+      "nuclear-particle-intro",
+      "computational-experimental",
+      "capstone-synthesis"
+    ],
+    "sections_total": 17,
+    "status": "complete",
+    "title": "Physics Knowledge Graph"
+  },
+  "nodes": [
+    {
+      "category": "Mathematics Foundations",
+      "description": "The algebraic and trigonometric toolkit physics runs on: manipulating equations, functions, exponents and logarithms, trigonometric identities, and solving systems of equations.",
+      "estimated_weeks": 2,
+      "id": "math-algebra-trigonometry",
+      "prerequisites": [],
+      "title": "Algebra and Trigonometry",
+      "topics_covered": [
+        "functions and graphs",
+        "exponents and logarithms",
+        "trigonometric functions and identities",
+        "vectors in 2D (intro)",
+        "systems of linear equations",
+        "quadratic and polynomial equations"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Differential calculus: limits, continuity, derivatives, and what a derivative means physically as a rate of change.",
+      "estimated_weeks": 2,
+      "id": "math-calculus-1",
+      "prerequisites": [
+        "math-algebra-trigonometry"
+      ],
+      "title": "Calculus I: Limits and Derivatives",
+      "topics_covered": [
+        "limits and continuity",
+        "derivatives and differentiation rules",
+        "chain rule, product and quotient rules",
+        "implicit differentiation",
+        "related rates",
+        "optimisation",
+        "Taylor polynomials (intro)"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Integral calculus and infinite series: integration as accumulation, techniques of integration, and series as approximations.",
+      "estimated_weeks": 2,
+      "id": "math-calculus-2",
+      "prerequisites": [
+        "math-calculus-1"
+      ],
+      "title": "Calculus II: Integrals and Series",
+      "topics_covered": [
+        "definite and indefinite integrals",
+        "integration by substitution and by parts",
+        "partial fractions",
+        "improper integrals",
+        "sequences and series",
+        "convergence tests",
+        "power series and Taylor series"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Vectors, matrices, and linear transformations \u2014 the language of quantum mechanics, rotations, and coupled systems.",
+      "estimated_weeks": 2,
+      "id": "math-linear-algebra",
+      "prerequisites": [
+        "math-algebra-trigonometry"
+      ],
+      "title": "Linear Algebra",
+      "topics_covered": [
+        "vectors and vector spaces",
+        "matrices, determinants, inverses",
+        "linear transformations",
+        "eigenvalues and eigenvectors",
+        "diagonalisation",
+        "inner products and orthogonality"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Calculus in several variables: partial derivatives, multiple integrals, and the geometry of fields \u2014 essential for electromagnetism and mechanics.",
+      "estimated_weeks": 2,
+      "id": "math-calculus-3",
+      "prerequisites": [
+        "math-calculus-2",
+        "math-linear-algebra"
+      ],
+      "title": "Calculus III: Multivariable Calculus",
+      "topics_covered": [
+        "partial derivatives",
+        "gradients and directional derivatives",
+        "multiple integrals",
+        "coordinate systems (polar, cylindrical, spherical)",
+        "parametric curves and surfaces"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "The calculus of vector fields: divergence, curl, and the integral theorems that turn local laws into global ones.",
+      "estimated_weeks": 2,
+      "id": "math-vector-calculus",
+      "prerequisites": [
+        "math-calculus-3"
+      ],
+      "title": "Vector Calculus",
+      "topics_covered": [
+        "vector fields",
+        "divergence and curl",
+        "line and surface integrals",
+        "Green's theorem",
+        "Stokes' theorem",
+        "divergence theorem",
+        "Dirac delta function (intro)"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "How to solve the equations physics is written in: first- and second-order ODEs, the workhorse of mechanics, circuits, and oscillations.",
+      "estimated_weeks": 2,
+      "id": "math-ordinary-differential-equations",
+      "prerequisites": [
+        "math-calculus-2",
+        "math-linear-algebra"
+      ],
+      "title": "Ordinary Differential Equations",
+      "topics_covered": [
+        "first-order ODEs",
+        "second-order linear ODEs",
+        "homogeneous and inhomogeneous equations",
+        "characteristic equation",
+        "coupled ODEs and normal modes (intro)",
+        "Laplace transforms (intro)"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Complex numbers as a practical tool: phasors, waves, and the complex exponential, plus the basics of functions of a complex variable.",
+      "estimated_weeks": 2,
+      "id": "math-complex-analysis",
+      "prerequisites": [
+        "math-calculus-2"
+      ],
+      "title": "Complex Numbers and Complex Analysis",
+      "topics_covered": [
+        "complex arithmetic and the complex plane",
+        "Euler's formula",
+        "complex exponentials and phasors",
+        "analytic functions",
+        "residues (intro)",
+        "complex numbers in waves and oscillations"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Decomposing signals and waves into frequencies: Fourier series and transforms, the basis of signal processing, optics, and quantum mechanics.",
+      "estimated_weeks": 2,
+      "id": "math-fourier-analysis",
+      "prerequisites": [
+        "math-calculus-2",
+        "math-complex-analysis"
+      ],
+      "title": "Fourier Analysis",
+      "topics_covered": [
+        "Fourier series",
+        "Fourier transform",
+        "convolution",
+        "frequency domain thinking",
+        "uncertainty / bandwidth relations (intro)"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "The equations of fields and waves: heat, wave, and Laplace equations, solved by separation of variables and boundary conditions.",
+      "estimated_weeks": 2,
+      "id": "math-partial-differential-equations",
+      "prerequisites": [
+        "math-ordinary-differential-equations",
+        "math-calculus-3",
+        "math-fourier-analysis"
+      ],
+      "title": "Partial Differential Equations",
+      "topics_covered": [
+        "classification of PDEs",
+        "heat equation",
+        "wave equation",
+        "Laplace and Poisson equations",
+        "separation of variables",
+        "boundary and initial conditions",
+        "eigenfunction expansions"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Probability, distributions, and error analysis: how to reason about measurement, uncertainty, and statistical mechanics.",
+      "estimated_weeks": 2,
+      "id": "math-probability-statistics",
+      "prerequisites": [
+        "math-calculus-2"
+      ],
+      "title": "Probability and Statistics",
+      "topics_covered": [
+        "probability basics",
+        "random variables and distributions",
+        "mean, variance, standard deviation",
+        "normal and Poisson distributions",
+        "error propagation",
+        "least-squares fitting"
+      ]
+    },
+    {
+      "category": "Mathematics Foundations",
+      "description": "Solving physics problems a computer can actually do: numerical integration, root finding, and simulating differential equations.",
+      "estimated_weeks": 2,
+      "id": "math-numerical-methods",
+      "prerequisites": [
+        "math-calculus-2",
+        "math-linear-algebra",
+        "math-ordinary-differential-equations"
+      ],
+      "title": "Numerical Methods",
+      "topics_covered": [
+        "numerical integration",
+        "root finding",
+        "numerical differentiation",
+        "Euler and Runge-Kutta methods",
+        "solving linear systems numerically",
+        "intro to simulation in Python"
+      ]
+    },
+    {
+      "id": "mech-kinematics",
+      "title": "Kinematics: Motion in One and Three Dimensions",
+      "category": "Classical Mechanics I",
+      "description": "Describing motion precisely: position, velocity, and acceleration as vectors, and how they relate through calculus in one, two, and three dimensions.",
+      "topics_covered": [
+        "position, displacement, velocity, acceleration",
+        "vector kinematics",
+        "projectile motion",
+        "relative motion and reference frames",
+        "circular motion and centripetal acceleration"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "math-algebra-trigonometry",
+        "math-calculus-1"
+      ]
+    },
+    {
+      "id": "mech-newtons-laws",
+      "title": "Newton's Laws and Forces",
+      "category": "Classical Mechanics I",
+      "description": "The laws of motion and the forces that cause them: free-body diagrams, friction, tension, normal force, and solving dynamics problems.",
+      "topics_covered": [
+        "Newton's three laws",
+        "free-body diagrams",
+        "friction, tension, normal force, drag",
+        "Newton's second law in components",
+        "equilibrium and non-equilibrium problems"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-kinematics",
+        "math-calculus-1"
+      ]
+    },
+    {
+      "id": "mech-work-energy",
+      "title": "Work, Energy, and Power",
+      "category": "Classical Mechanics I",
+      "description": "Energy as a bookkeeping tool: work, kinetic and potential energy, conservative forces, and conservation of mechanical energy.",
+      "topics_covered": [
+        "work and the work-energy theorem",
+        "kinetic energy",
+        "potential energy and conservative forces",
+        "conservation of mechanical energy",
+        "power and efficiency"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-newtons-laws",
+        "math-calculus-2"
+      ]
+    },
+    {
+      "id": "mech-momentum-collisions",
+      "title": "Momentum, Impulse, and Collisions",
+      "category": "Classical Mechanics I",
+      "description": "Linear momentum and its conservation: impulse, elastic and inelastic collisions, and the centre of mass.",
+      "topics_covered": [
+        "linear momentum and impulse",
+        "conservation of momentum",
+        "elastic and inelastic collisions",
+        "centre of mass",
+        "systems of particles"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-newtons-laws"
+      ]
+    },
+    {
+      "id": "mech-rotation",
+      "title": "Rotation, Torque, and Angular Momentum",
+      "category": "Classical Mechanics I",
+      "description": "The rotational analogues of force and momentum: torque, moment of inertia, rotational energy, and angular momentum conservation.",
+      "topics_covered": [
+        "angular kinematics",
+        "torque and moment of inertia",
+        "rotational kinetic energy",
+        "angular momentum and its conservation",
+        "rolling motion",
+        "gyroscopic motion (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-work-energy",
+        "mech-momentum-collisions",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "mech-gravitation",
+      "title": "Gravitation and Orbital Motion",
+      "category": "Classical Mechanics I",
+      "description": "Universal gravitation and what it predicts: planetary orbits, Kepler's laws, escape velocity, and satellites.",
+      "topics_covered": [
+        "Newton's law of universal gravitation",
+        "gravitational field and potential",
+        "Kepler's laws",
+        "circular and elliptical orbits",
+        "escape velocity and satellites"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-rotation",
+        "math-calculus-2"
+      ]
+    },
+    {
+      "id": "mech-lagrangian",
+      "title": "Lagrangian Mechanics",
+      "category": "Classical Mechanics II",
+      "description": "A new formulation of mechanics: generalised coordinates, the Lagrangian, and the Euler-Lagrange equations, which make constrained and symmetric systems far easier to solve.",
+      "topics_covered": [
+        "generalised coordinates",
+        "kinetic and potential energy in generalised coordinates",
+        "Euler-Lagrange equations",
+        "constraints and Lagrange multipliers",
+        "conservation laws and symmetries (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-work-energy",
+        "math-calculus-3",
+        "math-ordinary-differential-equations"
+      ]
+    },
+    {
+      "id": "mech-hamiltonian",
+      "title": "Hamiltonian Mechanics and Phase Space",
+      "category": "Classical Mechanics II",
+      "description": "Mechanics in phase space: the Hamiltonian, canonical equations, Poisson brackets, and the bridge to quantum mechanics and statistical mechanics.",
+      "topics_covered": [
+        "Hamiltonian and canonical equations",
+        "phase space",
+        "Poisson brackets",
+        "canonical transformations (intro)",
+        "Liouville's theorem",
+        "connection to quantum mechanics"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-lagrangian",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "mech-rigid-body",
+      "title": "Rigid Body Dynamics",
+      "category": "Classical Mechanics II",
+      "description": "How extended bodies move: the inertia tensor, Euler's equations, torque-free precession, and the physics of spinning tops and gyroscopes.",
+      "topics_covered": [
+        "inertia tensor",
+        "principal axes",
+        "Euler's equations",
+        "torque-free precession",
+        "gyroscopes and tops"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-rotation",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "mech-noninertial-frames",
+      "title": "Non-Inertial Reference Frames",
+      "category": "Classical Mechanics II",
+      "description": "Mechanics in accelerating and rotating frames: fictitious forces \u2014 centrifugal, Coriolis, and Euler \u2014 and where they show up on Earth.",
+      "topics_covered": [
+        "accelerating frames",
+        "rotating frames",
+        "centrifugal and Coriolis forces",
+        "Euler force",
+        "Foucault pendulum",
+        "weather and ocean currents (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-newtons-laws",
+        "mech-rotation"
+      ]
+    },
+    {
+      "id": "mech-central-forces",
+      "title": "Central Forces and Orbital Dynamics",
+      "category": "Classical Mechanics II",
+      "description": "Motion under a central force, worked through properly: effective potential, scattering, and why Kepler's laws fall out of Newton's laws.",
+      "topics_covered": [
+        "effective potential",
+        "bound and unbound orbits",
+        "Kepler's laws derived",
+        "Rutherford scattering (intro)",
+        "stability of orbits"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-gravitation",
+        "mech-lagrangian"
+      ]
+    },
+    {
+      "id": "mech-chaos",
+      "title": "Nonlinear Dynamics and Chaos",
+      "category": "Classical Mechanics II",
+      "description": "When small differences blow up: nonlinear oscillators, bifurcations, phase portraits, and deterministic chaos in simple mechanical systems.",
+      "topics_covered": [
+        "nonlinear oscillators",
+        "phase portraits",
+        "bifurcations",
+        "Lyapunov exponents (intro)",
+        "the driven pendulum and chaos",
+        "sensitivity to initial conditions"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-lagrangian",
+        "math-ordinary-differential-equations"
+      ]
+    },
+    {
+      "id": "wave-simple-harmonic",
+      "title": "Simple Harmonic Motion",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "The archetype of oscillation: mass on a spring, the simple pendulum, and the mathematics of sinusoidal motion that recurs everywhere in physics.",
+      "topics_covered": [
+        "mass-spring system",
+        "simple pendulum",
+        "sinusoidal motion and phasors",
+        "energy in harmonic motion",
+        "small oscillations"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-newtons-laws",
+        "math-ordinary-differential-equations"
+      ]
+    },
+    {
+      "id": "wave-damped-driven",
+      "title": "Damped and Driven Oscillations",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "Real oscillators lose energy and are driven: damping, resonance, quality factor, and why bridges and circuits care about natural frequencies.",
+      "topics_covered": [
+        "underdamped, overdamped, critically damped motion",
+        "driven oscillations and resonance",
+        "quality factor",
+        "transient vs steady state",
+        "resonance in everyday systems"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-simple-harmonic",
+        "math-complex-analysis"
+      ]
+    },
+    {
+      "id": "wave-coupled-modes",
+      "title": "Coupled Oscillators and Normal Modes",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "Systems with many moving parts: coupled pendulums, normal modes, and how a complicated motion decomposes into simple independent oscillations.",
+      "topics_covered": [
+        "coupled pendulums",
+        "normal modes and normal frequencies",
+        "eigenvalue approach to oscillations",
+        "beats",
+        "from discrete modes to continuous media"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-simple-harmonic",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "wave-equation",
+      "title": "The Wave Equation and Travelling Waves",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "How disturbances travel: the wave equation, travelling and standing waves, wave speed, and reflection and transmission at boundaries.",
+      "topics_covered": [
+        "deriving the wave equation",
+        "travelling waves",
+        "standing waves",
+        "reflection and transmission",
+        "wave speed in strings and media",
+        "dispersion (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-simple-harmonic",
+        "math-partial-differential-equations"
+      ]
+    },
+    {
+      "id": "wave-superposition",
+      "title": "Superposition, Interference, and Fourier Synthesis",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "Waves add: interference, beats, wave packets, and building any waveform out of sines with Fourier analysis.",
+      "topics_covered": [
+        "principle of superposition",
+        "interference and beats",
+        "wave packets and group velocity",
+        "Fourier synthesis of waves",
+        "coherence (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-equation",
+        "math-fourier-analysis"
+      ]
+    },
+    {
+      "id": "wave-acoustics",
+      "title": "Acoustics and Sound Waves",
+      "category": "Oscillations, Waves and Acoustics",
+      "description": "Sound as a physical phenomenon: pressure waves in air, intensity and decibels, resonance in pipes and rooms, and how hearing works.",
+      "topics_covered": [
+        "sound as a pressure wave",
+        "intensity, decibels, loudness",
+        "resonance in pipes and strings",
+        "Doppler effect",
+        "musical instruments and the ear"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-equation"
+      ]
+    },
+    {
+      "id": "thermo-temperature-heat",
+      "title": "Temperature, Heat, and Thermal Equilibrium",
+      "category": "Thermodynamics",
+      "description": "What temperature and heat actually are: thermal equilibrium, the zeroth law, heat capacity, and the ideal gas as a first model system.",
+      "topics_covered": [
+        "temperature and thermometers",
+        "zeroth law and thermal equilibrium",
+        "heat and heat capacity",
+        "ideal gas law",
+        "thermal expansion"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-work-energy",
+        "math-calculus-2"
+      ]
+    },
+    {
+      "id": "thermo-kinetic-theory",
+      "title": "Kinetic Theory of Gases",
+      "category": "Thermodynamics",
+      "description": "The microscopic origin of temperature and pressure: molecules in motion, the Maxwell-Boltzmann distribution, and transport phenomena.",
+      "topics_covered": [
+        "molecular model of an ideal gas",
+        "Maxwell-Boltzmann distribution",
+        "mean free path",
+        "diffusion, viscosity, thermal conduction",
+        "equipartition of energy"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-temperature-heat",
+        "math-probability-statistics"
+      ]
+    },
+    {
+      "id": "thermo-first-law",
+      "title": "The First Law: Energy Conservation",
+      "category": "Thermodynamics",
+      "description": "Energy conservation for thermal systems: internal energy, work in thermodynamic processes, enthalpy, and heat capacities at constant pressure and volume.",
+      "topics_covered": [
+        "internal energy",
+        "work in isothermal, adiabatic, isobaric, isochoric processes",
+        "enthalpy",
+        "heat capacities Cp and Cv",
+        "adiabatic processes"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-temperature-heat"
+      ]
+    },
+    {
+      "id": "thermo-second-law",
+      "title": "The Second Law and Entropy",
+      "category": "Thermodynamics",
+      "description": "Why some processes never run backwards: entropy, irreversibility, the Carnot cycle, and the limits the second law puts on engines and refrigerators.",
+      "topics_covered": [
+        "irreversible processes",
+        "entropy and the second law",
+        "Carnot cycle and absolute temperature",
+        "entropy changes in processes",
+        "free energy (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-first-law",
+        "math-probability-statistics"
+      ]
+    },
+    {
+      "id": "thermo-heat-engines",
+      "title": "Heat Engines, Refrigerators, and Efficiency",
+      "category": "Thermodynamics",
+      "description": "Turning heat into work in practice: Otto, Diesel, and Rankine cycles, refrigerators and heat pumps, and the efficiency limits that matter for real machines.",
+      "topics_covered": [
+        "Otto and Diesel cycles",
+        "Rankine cycle and steam plants",
+        "refrigerators and heat pumps",
+        "coefficient of performance",
+        "real engines vs ideal limits"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-second-law"
+      ]
+    },
+    {
+      "id": "thermo-phase-transitions",
+      "title": "Phase Transitions and Thermodynamic Potentials",
+      "category": "Thermodynamics",
+      "description": "How matter changes phase: latent heat, phase diagrams, the Clausius-Clapeyron relation, and the thermodynamic potentials that tell you which phase wins.",
+      "topics_covered": [
+        "phase diagrams",
+        "latent heat",
+        "Clausius-Clapeyron equation",
+        "Helmholtz and Gibbs free energy",
+        "chemical potential (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-first-law",
+        "thermo-second-law"
+      ]
+    },
+    {
+      "id": "stat-microstates-entropy",
+      "title": "Microstates, Macrostates, and Entropy",
+      "category": "Statistical Mechanics",
+      "description": "Entropy from counting: microstates and macrostates, the Boltzmann entropy formula, and why the most probable state is the one you actually see.",
+      "topics_covered": [
+        "microstates and macrostates",
+        "Boltzmann entropy S = k ln W",
+        "multiplicity and combinatorics",
+        "the most probable distribution",
+        "irreversibility from statistics"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "thermo-second-law",
+        "math-probability-statistics"
+      ]
+    },
+    {
+      "id": "stat-boltzmann-distribution",
+      "title": "The Boltzmann Distribution",
+      "category": "Statistical Mechanics",
+      "description": "How energy is shared at a given temperature: the Boltzmann factor, canonical ensemble, and temperature as a Lagrange multiplier.",
+      "topics_covered": [
+        "Boltzmann factor",
+        "canonical ensemble",
+        "temperature and energy fluctuations",
+        "equipartition revisited",
+        "applications to gases and solids"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "stat-microstates-entropy",
+        "mech-hamiltonian"
+      ]
+    },
+    {
+      "id": "stat-partition-functions",
+      "title": "Partition Functions",
+      "category": "Statistical Mechanics",
+      "description": "The engine room of statistical mechanics: partition functions, and how every thermodynamic quantity is a derivative of one.",
+      "topics_covered": [
+        "canonical partition function",
+        "free energy from Z",
+        "internal energy and heat capacity",
+        "grand canonical ensemble",
+        "ideal gas from the partition function"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "stat-boltzmann-distribution"
+      ]
+    },
+    {
+      "id": "stat-quantum-statistics",
+      "title": "Quantum Statistics: Fermi-Dirac and Bose-Einstein",
+      "category": "Statistical Mechanics",
+      "description": "What changes when particles are indistinguishable: fermions and bosons, the Fermi sea, Bose-Einstein condensation, and the black-body spectrum.",
+      "topics_covered": [
+        "indistinguishable particles",
+        "Fermi-Dirac distribution and the Fermi sea",
+        "Bose-Einstein distribution",
+        "Bose-Einstein condensation",
+        "black-body radiation (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "stat-partition-functions"
+      ]
+    },
+    {
+      "id": "stat-phase-transitions",
+      "title": "Phase Transitions and Critical Phenomena",
+      "category": "Statistical Mechanics",
+      "description": "Why matter changes phase abruptly: order parameters, mean-field theory, critical exponents, and universality near a critical point.",
+      "topics_covered": [
+        "order parameters",
+        "mean-field theory",
+        "critical exponents",
+        "universality",
+        "Ising model (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "stat-partition-functions",
+        "thermo-phase-transitions"
+      ]
+    },
+    {
+      "id": "em-electric-charge-field",
+      "title": "Electric Charge and the Electric Field",
+      "category": "Electromagnetism I",
+      "description": "Charge, Coulomb's law, and the electric field: how charges exert forces at a distance, and how fields make that idea precise.",
+      "topics_covered": [
+        "electric charge and Coulomb's law",
+        "the electric field",
+        "field lines and superposition",
+        "electric field of continuous charge distributions",
+        "dipoles (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "math-vector-calculus",
+        "mech-newtons-laws"
+      ]
+    },
+    {
+      "id": "em-gauss-law",
+      "title": "Gauss's Law",
+      "category": "Electromagnetism I",
+      "description": "Flux and symmetry: Gauss's law turns hard field calculations into easy ones for symmetric charge distributions.",
+      "topics_covered": [
+        "electric flux",
+        "Gauss's law",
+        "spheres, cylinders, and planes",
+        "conductors in electrostatic equilibrium",
+        "field at a conductor surface"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electric-charge-field"
+      ]
+    },
+    {
+      "id": "em-electric-potential",
+      "title": "Electric Potential and Potential Energy",
+      "category": "Electromagnetism I",
+      "description": "Voltage as energy per charge: potential, equipotential surfaces, and the relation between field and potential.",
+      "topics_covered": [
+        "electric potential energy",
+        "electric potential and voltage",
+        "equipotential surfaces",
+        "potential from the field and vice versa",
+        "potential of charge distributions"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-gauss-law",
+        "math-calculus-3"
+      ]
+    },
+    {
+      "id": "em-capacitors-dielectrics",
+      "title": "Capacitors and Dielectrics",
+      "category": "Electromagnetism I",
+      "description": "Storing charge and energy: capacitance, capacitors in circuits, and how insulating materials change the field.",
+      "topics_covered": [
+        "capacitance",
+        "capacitors in series and parallel",
+        "energy stored in a capacitor",
+        "dielectrics and polarisation",
+        "electric displacement (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electric-potential"
+      ]
+    },
+    {
+      "id": "em-magnetic-fields",
+      "title": "Magnetic Fields and Magnetic Forces",
+      "category": "Electromagnetism I",
+      "description": "Magnetism from moving charge: the magnetic field, the Lorentz force, and how charged particles move in magnetic fields.",
+      "topics_covered": [
+        "magnetic field and the Lorentz force",
+        "motion of charges in magnetic fields",
+        "magnetic force on a current-carrying wire",
+        "magnetic dipole moment",
+        "Hall effect"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electric-charge-field",
+        "mech-rotation"
+      ]
+    },
+    {
+      "id": "em-ampere-law",
+      "title": "Ampere's Law and Magnetostatics",
+      "category": "Electromagnetism I",
+      "description": "The magnetic analogue of Gauss's law: Ampere's law, the Biot-Savart law, and the fields of wires, loops, and solenoids.",
+      "topics_covered": [
+        "Biot-Savart law",
+        "Ampere's law",
+        "field of a wire, loop, and solenoid",
+        "magnetic materials (intro)",
+        "magnetic flux"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-magnetic-fields",
+        "math-vector-calculus"
+      ]
+    },
+    {
+      "id": "em-faraday-induction",
+      "title": "Faraday's Law and Electromagnetic Induction",
+      "category": "Electromagnetism II",
+      "description": "Changing magnetic fields make electric fields: induction, Lenz's law, generators, transformers, and inductance.",
+      "topics_covered": [
+        "magnetic flux and Faraday's law",
+        "Lenz's law",
+        "motional EMF",
+        "generators and transformers",
+        "inductance and inductors"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-ampere-law"
+      ]
+    },
+    {
+      "id": "em-maxwell-equations",
+      "title": "Maxwell's Equations",
+      "category": "Electromagnetism II",
+      "description": "The four equations that unify electricity and magnetism: displacement current, and Maxwell's equations in integral and differential form.",
+      "topics_covered": [
+        "displacement current",
+        "Maxwell's equations in integral form",
+        "Maxwell's equations in differential form",
+        "boundary conditions",
+        "conservation of charge"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-faraday-induction",
+        "math-vector-calculus"
+      ]
+    },
+    {
+      "id": "em-electromagnetic-waves",
+      "title": "Electromagnetic Waves",
+      "category": "Electromagnetism II",
+      "description": "Light as an electromagnetic wave: the wave equation from Maxwell's equations, the spectrum, polarisation, and reflection and refraction.",
+      "topics_covered": [
+        "wave equation from Maxwell's equations",
+        "speed of light",
+        "electromagnetic spectrum",
+        "polarisation",
+        "reflection and refraction (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-maxwell-equations",
+        "wave-equation"
+      ]
+    },
+    {
+      "id": "em-circuits-dc",
+      "title": "DC Circuits",
+      "category": "Electromagnetism II",
+      "description": "Currents and circuits: resistance, Ohm's law, Kirchhoff's rules, and RC circuits \u2014 the practical side of electromagnetism.",
+      "topics_covered": [
+        "current and resistance",
+        "Ohm's law",
+        "Kirchhoff's rules",
+        "resistors in series and parallel",
+        "RC circuits"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electric-potential",
+        "em-capacitors-dielectrics"
+      ]
+    },
+    {
+      "id": "em-circuits-ac",
+      "title": "AC Circuits and Impedance",
+      "category": "Electromagnetism II",
+      "description": "Alternating current: phasors, impedance, resonance in RLC circuits, and power in AC systems.",
+      "topics_covered": [
+        "AC voltage and current",
+        "phasors and impedance",
+        "RLC circuits and resonance",
+        "power in AC circuits",
+        "filters (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-circuits-dc",
+        "em-faraday-induction",
+        "math-complex-analysis"
+      ]
+    },
+    {
+      "id": "em-field-energy",
+      "title": "Energy and Momentum in Electromagnetic Fields",
+      "category": "Electromagnetism II",
+      "description": "Fields carry energy and momentum: the Poynting vector, radiation pressure, and how light can push on things.",
+      "topics_covered": [
+        "energy density in fields",
+        "Poynting vector",
+        "radiation pressure",
+        "momentum of light",
+        "antennas (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-maxwell-equations"
+      ]
+    },
+    {
+      "id": "opt-geometric-optics",
+      "title": "Geometric Optics: Reflection and Refraction",
+      "category": "Optics",
+      "description": "Light as rays: reflection, refraction, Snell's law, total internal reflection, and how mirrors and prisms work.",
+      "topics_covered": [
+        "reflection and Snell's law",
+        "total internal reflection",
+        "mirrors",
+        "prisms and dispersion",
+        "Fermat's principle (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electromagnetic-waves"
+      ]
+    },
+    {
+      "id": "opt-lenses-instruments",
+      "title": "Lenses and Optical Instruments",
+      "category": "Optics",
+      "description": "Forming images with lenses: thin-lens equation, telescopes, microscopes, cameras, and the human eye.",
+      "topics_covered": [
+        "thin lenses and image formation",
+        "magnification",
+        "telescopes",
+        "microscopes",
+        "cameras and the eye"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "opt-geometric-optics"
+      ]
+    },
+    {
+      "id": "opt-interference",
+      "title": "Interference of Light",
+      "category": "Optics",
+      "description": "Light waves interfering: double-slit experiments, thin films, interferometers, and what interference reveals about coherence.",
+      "topics_covered": [
+        "double-slit interference",
+        "thin-film interference",
+        "Michelson interferometer",
+        "coherence",
+        "applications in measurement"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "wave-superposition",
+        "em-electromagnetic-waves"
+      ]
+    },
+    {
+      "id": "opt-diffraction",
+      "title": "Diffraction and Resolution",
+      "category": "Optics",
+      "description": "Light bending around edges: single-slit and grating diffraction, and the fundamental limits on how sharply any instrument can see.",
+      "topics_covered": [
+        "single-slit diffraction",
+        "diffraction gratings",
+        "Rayleigh criterion and resolution",
+        "diffraction limits of telescopes and microscopes",
+        "X-ray diffraction (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "opt-interference"
+      ]
+    },
+    {
+      "id": "opt-modern-optics",
+      "title": "Modern Optics: Lasers and Fibre Optics",
+      "category": "Optics",
+      "description": "Twentieth-century optics in practice: lasers, optical fibres, holography, and nonlinear optics at an introductory level.",
+      "topics_covered": [
+        "stimulated emission and lasers",
+        "optical fibres and total internal reflection",
+        "holography (intro)",
+        "nonlinear optics (intro)",
+        "photonics applications"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "opt-diffraction",
+        "math-fourier-analysis"
+      ]
+    },
+    {
+      "id": "qm-origins",
+      "title": "Origins of Quantum Mechanics",
+      "category": "Quantum Mechanics I",
+      "description": "Where classical physics broke: black-body radiation, the photoelectric effect, atomic spectra, and the Bohr model that pointed beyond them.",
+      "topics_covered": [
+        "black-body radiation and Planck",
+        "photoelectric effect",
+        "Compton scattering",
+        "atomic spectra and the Bohr model",
+        "de Broglie wavelength"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "em-electromagnetic-waves",
+        "stat-quantum-statistics"
+      ]
+    },
+    {
+      "id": "qm-wave-particle-duality",
+      "title": "Wave-Particle Duality",
+      "category": "Quantum Mechanics I",
+      "description": "Particles that behave like waves and waves that behave like particles: matter waves, the uncertainty principle, and what a wavefunction means.",
+      "topics_covered": [
+        "matter waves",
+        "double-slit with electrons",
+        "Heisenberg uncertainty principle",
+        "wave packets",
+        "the wavefunction and probability"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-origins",
+        "opt-interference"
+      ]
+    },
+    {
+      "id": "qm-schrodinger-equation",
+      "title": "The Schr\u00f6dinger Equation",
+      "category": "Quantum Mechanics I",
+      "description": "The central equation of quantum mechanics: the time-dependent and time-independent Schr\u00f6dinger equations, operators, and expectation values.",
+      "topics_covered": [
+        "time-dependent Schr\u00f6dinger equation",
+        "time-independent Schr\u00f6dinger equation",
+        "operators and observables",
+        "expectation values",
+        "stationary states"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-wave-particle-duality",
+        "math-partial-differential-equations",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "qm-potential-wells",
+      "title": "Potential Wells, Barriers, and Tunnelling",
+      "category": "Quantum Mechanics I",
+      "description": "Quantum particles in boxes and at barriers: bound states, quantised energies, and tunnelling through classically forbidden regions.",
+      "topics_covered": [
+        "infinite square well",
+        "finite square well",
+        "potential steps and barriers",
+        "quantum tunnelling",
+        "scanning tunnelling microscope"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-schrodinger-equation"
+      ]
+    },
+    {
+      "id": "qm-harmonic-oscillator",
+      "title": "The Quantum Harmonic Oscillator",
+      "category": "Quantum Mechanics I",
+      "description": "The quantum version of the most important model in physics: quantised energy levels, ladder operators, and zero-point energy.",
+      "topics_covered": [
+        "quantised energy levels",
+        "ladder operators",
+        "zero-point energy",
+        "wavefunctions of the oscillator",
+        "applications to molecules and fields"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-schrodinger-equation"
+      ]
+    },
+    {
+      "id": "qm-hydrogen-atom",
+      "title": "The Hydrogen Atom",
+      "category": "Quantum Mechanics I",
+      "description": "Quantum mechanics applied to a real atom: solving the Schr\u00f6dinger equation in three dimensions, orbitals, and the quantum numbers.",
+      "topics_covered": [
+        "Schr\u00f6dinger equation in spherical coordinates",
+        "quantum numbers n, l, m",
+        "orbitals and probability clouds",
+        "angular momentum",
+        "the periodic table (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-potential-wells",
+        "qm-harmonic-oscillator",
+        "math-calculus-3"
+      ]
+    },
+    {
+      "id": "qm-spin-angular-momentum",
+      "title": "Spin and Angular Momentum",
+      "category": "Quantum Mechanics II",
+      "description": "Angular momentum in quantum mechanics: orbital and spin angular momentum, Pauli matrices, and the Stern-Gerlach experiment.",
+      "topics_covered": [
+        "quantised angular momentum",
+        "spin-1/2 and Pauli matrices",
+        "Stern-Gerlach experiment",
+        "addition of angular momentum",
+        "spin-orbit coupling (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-hydrogen-atom",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "qm-perturbation-theory",
+      "title": "Perturbation Theory",
+      "category": "Quantum Mechanics II",
+      "description": "Solving almost-solvable problems: time-independent perturbation theory, energy shifts, and the fine structure of hydrogen.",
+      "topics_covered": [
+        "time-independent perturbation theory",
+        "first- and second-order corrections",
+        "degenerate perturbation theory",
+        "fine structure of hydrogen",
+        "Stark and Zeeman effects"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-hydrogen-atom",
+        "qm-harmonic-oscillator"
+      ]
+    },
+    {
+      "id": "qm-identical-particles",
+      "title": "Identical Particles and Exchange Symmetry",
+      "category": "Quantum Mechanics II",
+      "description": "What indistinguishability does to quantum states: symmetric and antisymmetric wavefunctions, the Pauli principle, and the structure of atoms.",
+      "topics_covered": [
+        "exchange symmetry",
+        "bosons and fermions",
+        "Pauli exclusion principle",
+        "helium atom",
+        "multi-electron atoms (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-spin-angular-momentum",
+        "stat-quantum-statistics"
+      ]
+    },
+    {
+      "id": "qm-time-dependent",
+      "title": "Time-Dependent Perturbation Theory and Transitions",
+      "category": "Quantum Mechanics II",
+      "description": "How quantum systems change in time: transitions between states, Fermi's golden rule, and the physics of emission and absorption.",
+      "topics_covered": [
+        "time-dependent perturbation theory",
+        "Fermi's golden rule",
+        "transition rates",
+        "spontaneous and stimulated emission",
+        "selection rules"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-perturbation-theory"
+      ]
+    },
+    {
+      "id": "qm-scattering",
+      "title": "Scattering Theory",
+      "category": "Quantum Mechanics II",
+      "description": "What collisions reveal: scattering amplitudes, cross sections, the Born approximation, and partial waves.",
+      "topics_covered": [
+        "scattering amplitude and cross section",
+        "Born approximation",
+        "partial wave analysis",
+        "resonances",
+        "scattering experiments"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-time-dependent",
+        "qm-potential-wells"
+      ]
+    },
+    {
+      "id": "qm-entanglement-measurement",
+      "title": "Entanglement, Measurement, and Interpretation",
+      "category": "Quantum Mechanics II",
+      "description": "The strange heart of quantum mechanics: entanglement, Bell's theorem, measurement, and what the theory says about reality.",
+      "topics_covered": [
+        "entangled states",
+        "EPR paradox and Bell's theorem",
+        "measurement and collapse",
+        "decoherence (intro)",
+        "interpretations of quantum mechanics"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-identical-particles",
+        "qm-spin-angular-momentum"
+      ]
+    },
+    {
+      "id": "rel-postulates-lorentz",
+      "title": "Postulates of Relativity and Lorentz Transformations",
+      "category": "Special Relativity",
+      "description": "Einstein's two postulates and what they force on space and time: the Lorentz transformations, and why simultaneity is relative.",
+      "topics_covered": [
+        "the two postulates",
+        "Lorentz transformations",
+        "relativity of simultaneity",
+        "invariant interval",
+        "spacetime diagrams"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-kinematics",
+        "em-electromagnetic-waves"
+      ]
+    },
+    {
+      "id": "rel-time-dilation-length",
+      "title": "Time Dilation and Length Contraction",
+      "category": "Special Relativity",
+      "description": "The famous consequences: moving clocks run slow, moving objects shrink, and the twin paradox resolved.",
+      "topics_covered": [
+        "time dilation",
+        "length contraction",
+        "muon decay",
+        "the twin paradox",
+        "velocity addition"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "rel-postulates-lorentz"
+      ]
+    },
+    {
+      "id": "rel-relativistic-dynamics",
+      "title": "Relativistic Dynamics and E = mc\u00b2",
+      "category": "Special Relativity",
+      "description": "Momentum and energy at high speed: relativistic momentum, mass-energy equivalence, and conservation in particle collisions.",
+      "topics_covered": [
+        "relativistic momentum",
+        "mass-energy equivalence",
+        "relativistic kinetic energy",
+        "conservation laws in collisions",
+        "particle accelerators (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "rel-time-dilation-length",
+        "mech-momentum-collisions"
+      ]
+    },
+    {
+      "id": "rel-spacetime-four-vectors",
+      "title": "Spacetime and Four-Vectors",
+      "category": "Special Relativity",
+      "description": "Relativity in its natural language: four-vectors, the metric, and invariants that all observers agree on.",
+      "topics_covered": [
+        "four-vectors",
+        "the Minkowski metric",
+        "invariants",
+        "energy-momentum four-vector",
+        "Minkowski diagrams"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "rel-relativistic-dynamics",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "rel-relativistic-em",
+      "title": "Relativistic Electromagnetism",
+      "category": "Special Relativity",
+      "description": "Electricity and magnetism as one thing seen from different frames: how fields transform, and the electromagnetic field tensor.",
+      "topics_covered": [
+        "transformation of electric and magnetic fields",
+        "electromagnetic field tensor",
+        "relativistic origin of magnetism",
+        "radiation from accelerated charges (intro)",
+        "covariant Maxwell equations (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "rel-spacetime-four-vectors",
+        "em-maxwell-equations"
+      ]
+    },
+    {
+      "id": "gr-equivalence-principle",
+      "title": "The Equivalence Principle",
+      "category": "General Relativity (Intro)",
+      "description": "Gravity as acceleration: the equivalence principle, gravitational redshift, and why free fall feels like no gravity at all.",
+      "topics_covered": [
+        "equivalence of inertial and gravitational mass",
+        "free fall and weightlessness",
+        "gravitational redshift",
+        "clocks in gravitational fields",
+        "the elevator thought experiment"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "rel-postulates-lorentz",
+        "mech-gravitation"
+      ]
+    },
+    {
+      "id": "gr-curved-spacetime",
+      "title": "Curved Spacetime and Geodesics",
+      "category": "General Relativity (Intro)",
+      "description": "The core idea of general relativity: mass tells spacetime how to curve, and curved spacetime tells matter how to move \u2014 along geodesics.",
+      "topics_covered": [
+        "spacetime curvature (conceptual)",
+        "geodesics",
+        "the metric tensor (intro)",
+        "curved vs flat geometry",
+        "light bending"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "gr-equivalence-principle",
+        "math-calculus-3"
+      ]
+    },
+    {
+      "id": "gr-einstein-field-equations",
+      "title": "The Einstein Field Equations",
+      "category": "General Relativity (Intro)",
+      "description": "The equations of general relativity, at an introductory level: what each side means, the Schwarzschild solution, and its classic tests.",
+      "topics_covered": [
+        "the field equations in words and symbols",
+        "stress-energy tensor (intro)",
+        "Schwarzschild solution",
+        "perihelion of Mercury",
+        "gravitational time dilation"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "gr-curved-spacetime",
+        "math-vector-calculus"
+      ]
+    },
+    {
+      "id": "gr-black-holes",
+      "title": "Black Holes",
+      "category": "General Relativity (Intro)",
+      "description": "The most extreme prediction of general relativity: event horizons, Schwarzschild radius, and what we have actually observed.",
+      "topics_covered": [
+        "Schwarzschild radius and event horizon",
+        "orbits around black holes",
+        "Hawking radiation (intro)",
+        "gravitational waves",
+        "observations: LIGO and the Event Horizon Telescope"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "gr-einstein-field-equations"
+      ]
+    },
+    {
+      "id": "gr-cosmology",
+      "title": "Cosmology: The Expanding Universe",
+      "category": "General Relativity (Intro)",
+      "description": "General relativity applied to the whole universe: expansion, the Big Bang, the cosmic microwave background, and dark matter and dark energy.",
+      "topics_covered": [
+        "the expanding universe and Hubble's law",
+        "FLRW models (intro)",
+        "cosmic microwave background",
+        "Big Bang nucleosynthesis (intro)",
+        "dark matter and dark energy"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "gr-einstein-field-equations"
+      ]
+    },
+    {
+      "id": "solid-atomic-structure",
+      "title": "Atomic Structure and the Periodic Table",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "Many-electron atoms: shells, the Pauli principle, and how the periodic table emerges from quantum mechanics.",
+      "topics_covered": [
+        "multi-electron atoms",
+        "electron shells and subshells",
+        "the periodic table explained",
+        "ionisation energies",
+        "spectroscopy of atoms"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-hydrogen-atom",
+        "qm-identical-particles"
+      ]
+    },
+    {
+      "id": "solid-molecules-bonding",
+      "title": "Molecules and Chemical Bonding",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "How atoms stick together: covalent, ionic, and metallic bonds, molecular orbitals, and molecular spectra.",
+      "topics_covered": [
+        "covalent and ionic bonding",
+        "molecular orbitals",
+        "rotational and vibrational spectra",
+        "van der Waals forces",
+        "hydrogen bonding"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "solid-atomic-structure"
+      ]
+    },
+    {
+      "id": "solid-crystal-structure",
+      "title": "Crystal Structure and Lattices",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "Order in solids: crystal lattices, unit cells, reciprocal space, and X-ray diffraction as a probe of structure.",
+      "topics_covered": [
+        "crystal lattices and unit cells",
+        "Bravais lattices",
+        "reciprocal lattice",
+        "X-ray diffraction",
+        "defects in crystals"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "solid-molecules-bonding",
+        "math-linear-algebra"
+      ]
+    },
+    {
+      "id": "solid-electronic-bands",
+      "title": "Electronic Band Structure",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "Why some solids conduct and others don't: energy bands, the Fermi surface, and the distinction between metals, insulators, and semiconductors.",
+      "topics_covered": [
+        "free electron model",
+        "energy bands",
+        "Fermi surface",
+        "metals vs insulators",
+        "effective mass"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "solid-crystal-structure",
+        "qm-spin-angular-momentum"
+      ]
+    },
+    {
+      "id": "solid-semiconductors",
+      "title": "Semiconductors and Devices",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "The physics behind modern electronics: doping, p-n junctions, diodes, transistors, and how a chip actually works.",
+      "topics_covered": [
+        "doping and charge carriers",
+        "p-n junctions",
+        "diodes",
+        "transistors",
+        "integrated circuits (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "solid-electronic-bands"
+      ]
+    },
+    {
+      "id": "solid-magnetism-superconductivity",
+      "title": "Magnetism and Superconductivity",
+      "category": "Atomic, Molecular and Solid State Physics",
+      "description": "Collective quantum behaviour in solids: ferromagnetism, superconductivity, Cooper pairs, and the Meissner effect.",
+      "topics_covered": [
+        "ferromagnetism and domains",
+        "superconductivity and the Meissner effect",
+        "Cooper pairs and BCS theory (intro)",
+        "magnetic materials",
+        "applications: MRI, maglev, quantum devices"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "solid-electronic-bands",
+        "stat-quantum-statistics"
+      ]
+    },
+    {
+      "id": "nuc-nuclear-structure",
+      "title": "Nuclear Structure",
+      "category": "Nuclear and Particle Physics (Intro)",
+      "description": "The nucleus: protons and neutrons, the strong force, binding energy, and the chart of nuclides.",
+      "topics_covered": [
+        "protons, neutrons, and isotopes",
+        "binding energy and mass defect",
+        "the strong nuclear force",
+        "nuclear models (intro)",
+        "the chart of nuclides"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-hydrogen-atom",
+        "qm-identical-particles"
+      ]
+    },
+    {
+      "id": "nuc-radioactivity-decay",
+      "title": "Radioactivity and Decay",
+      "category": "Nuclear and Particle Physics (Intro)",
+      "description": "Unstable nuclei: alpha, beta, and gamma decay, half-life, and the decay chains that power the Earth and date rocks.",
+      "topics_covered": [
+        "alpha, beta, and gamma decay",
+        "half-life and decay laws",
+        "decay chains",
+        "carbon dating",
+        "radiation and dose (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "nuc-nuclear-structure",
+        "qm-potential-wells"
+      ]
+    },
+    {
+      "id": "nuc-fission-fusion",
+      "title": "Fission and Fusion",
+      "category": "Nuclear and Particle Physics (Intro)",
+      "description": "Energy from the nucleus: fission reactors, fusion in stars and on Earth, and the physics behind nuclear power.",
+      "topics_covered": [
+        "nuclear fission and chain reactions",
+        "fission reactors",
+        "fusion in stars",
+        "fusion reactors and ITER",
+        "nuclear waste and safety"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "nuc-radioactivity-decay",
+        "thermo-first-law"
+      ]
+    },
+    {
+      "id": "nuc-particle-zoo",
+      "title": "The Particle Zoo and the Standard Model",
+      "category": "Nuclear and Particle Physics (Intro)",
+      "description": "The fundamental particles and forces: quarks, leptons, bosons, the Standard Model, and the Higgs mechanism.",
+      "topics_covered": [
+        "quarks and leptons",
+        "the four fundamental forces",
+        "the Standard Model",
+        "the Higgs boson",
+        "beyond the Standard Model (intro)"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "nuc-nuclear-structure",
+        "rel-relativistic-dynamics"
+      ]
+    },
+    {
+      "id": "nuc-detectors-accelerators",
+      "title": "Particle Detectors and Accelerators",
+      "category": "Nuclear and Particle Physics (Intro)",
+      "description": "How we see the invisible: particle accelerators, detectors, and the experiments that discovered the Higgs boson.",
+      "topics_covered": [
+        "how accelerators work",
+        "detectors: tracking, calorimetry, muon chambers",
+        "the LHC",
+        "data analysis in particle physics (intro)",
+        "neutrino experiments"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "nuc-particle-zoo",
+        "em-magnetic-fields"
+      ]
+    },
+    {
+      "id": "comp-data-analysis",
+      "title": "Data Analysis and Error Handling",
+      "category": "Computational and Experimental Physics",
+      "description": "Turning measurements into results: uncertainties, error propagation, fitting, and how to know whether your data agrees with a theory.",
+      "topics_covered": [
+        "random and systematic errors",
+        "error propagation",
+        "least-squares fitting",
+        "chi-squared tests",
+        "plotting and presenting data"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "math-probability-statistics",
+        "math-numerical-methods"
+      ]
+    },
+    {
+      "id": "comp-simulation",
+      "title": "Simulation of Physical Systems",
+      "category": "Computational and Experimental Physics",
+      "description": "Physics in silico: simulating dynamics, fields, and waves numerically, and checking a simulation against analytic results.",
+      "topics_covered": [
+        "simulating ODEs and PDEs",
+        "molecular dynamics (intro)",
+        "finite differences",
+        "stability and convergence",
+        "visualising simulations"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "math-numerical-methods",
+        "math-ordinary-differential-equations"
+      ]
+    },
+    {
+      "id": "comp-experimental-methods",
+      "title": "Experimental Methods and Instrumentation",
+      "category": "Computational and Experimental Physics",
+      "description": "How physics is actually measured: sensors, amplifiers, oscilloscopes, vacuum and cryogenics, and designing an experiment.",
+      "topics_covered": [
+        "sensors and transducers",
+        "amplifiers and signal conditioning",
+        "oscilloscopes and data acquisition",
+        "vacuum and cryogenics (intro)",
+        "experimental design"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "comp-data-analysis",
+        "em-circuits-dc"
+      ]
+    },
+    {
+      "id": "comp-modelling",
+      "title": "Statistical Modelling and Monte Carlo Methods",
+      "category": "Computational and Experimental Physics",
+      "description": "Modelling randomness: Monte Carlo simulation, random sampling, and using computation to solve problems no equation can.",
+      "topics_covered": [
+        "random numbers and sampling",
+        "Monte Carlo integration",
+        "Markov chain Monte Carlo (intro)",
+        "simulating statistical systems",
+        "Ising model simulation"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "comp-simulation",
+        "stat-partition-functions"
+      ]
+    },
+    {
+      "id": "comp-scientific-computing",
+      "title": "Scientific Computing and Reproducibility",
+      "category": "Computational and Experimental Physics",
+      "description": "Doing computational physics properly: version control, notebooks, testing, and making results someone else can reproduce.",
+      "topics_covered": [
+        "Python for physics",
+        "version control with Git",
+        "Jupyter notebooks",
+        "testing numerical code",
+        "reproducible research"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "comp-modelling",
+        "comp-experimental-methods"
+      ]
+    },
+    {
+      "id": "cap-unifying-themes",
+      "title": "Unifying Themes: Symmetry, Conservation, and Fields",
+      "category": "Capstone and Synthesis",
+      "description": "Stepping back to see the whole picture: how symmetry generates conservation laws, how fields unify forces, and how the same mathematics recurs across physics.",
+      "topics_covered": [
+        "Noether's theorem",
+        "symmetry and conservation laws",
+        "fields as the unifying language",
+        "least action across physics",
+        "the structure of physical theories"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "mech-hamiltonian",
+        "em-maxwell-equations",
+        "qm-schrodinger-equation",
+        "stat-partition-functions"
+      ]
+    },
+    {
+      "id": "cap-frontiers",
+      "title": "Frontiers of Physics",
+      "category": "Capstone and Synthesis",
+      "description": "Where physics stands now: quantum field theory, the search for quantum gravity, dark matter and dark energy, and the open questions.",
+      "topics_covered": [
+        "quantum field theory (intro)",
+        "the search for quantum gravity",
+        "dark matter and dark energy",
+        "open questions in physics",
+        "how to read current research"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "qm-entanglement-measurement",
+        "gr-cosmology",
+        "nuc-particle-zoo"
+      ]
+    },
+    {
+      "id": "cap-research-project",
+      "title": "Independent Research Project",
+      "category": "Capstone and Synthesis",
+      "description": "Putting it all together: choose a problem, survey the literature, model or measure it, and present the result as a physicist would.",
+      "topics_covered": [
+        "choosing a research question",
+        "literature survey",
+        "modelling or experiment",
+        "analysing results",
+        "writing and presenting a report"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "comp-scientific-computing",
+        "comp-experimental-methods"
+      ]
+    },
+    {
+      "id": "cap-physics-in-society",
+      "title": "Physics in Society: Communication and Responsibility",
+      "category": "Capstone and Synthesis",
+      "description": "Physics beyond the textbook: communicating science honestly, the ethics of technology, and what a physics education is for.",
+      "topics_covered": [
+        "communicating physics to non-specialists",
+        "science and the media",
+        "ethics of dual-use technology",
+        "careers in physics",
+        "lifelong learning in physics"
+      ],
+      "estimated_weeks": 2,
+      "prerequisites": [
+        "cap-unifying-themes",
+        "comp-scientific-computing"
+      ]
+    }
+  ]
+}
