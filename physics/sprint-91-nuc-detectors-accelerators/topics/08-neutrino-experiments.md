@@ -1,0 +1,58 @@
+# Topic 8 — Neutrino Experiments
+
+Neutrinos interact only through the weak force. A typical neutrino crosses the Earth with a small probability of interacting at all, which makes neutrinos superb messengers from the Sun, supernovae, and the early universe — and miserable experimental subjects. Neutrino physics is therefore the art of compensation: enormous fluxes, enormous detectors, long baselines, and ruthless background suppression, all to record a handful of interactions and infer properties of particles that almost never deign to interact.
+
+## Why neutrinos are hard, and why they matter
+
+The neutrino-nucleon cross section at GeV energies is of order 10^-38 cm^2 per nucleon, growing roughly linearly with energy. Compare a hadronic cross section near 10^-25 cm^2: neutrinos are some thirteen orders of magnitude less likely to interact. Yet the universe is full of them. The Sun emits about 10^38 neutrinos per second; at Earth the solar neutrino flux is roughly 6 × 10^10 per square centimetre per second, and essentially all pass through the body unnoticed. Neutrinos matter because they carry information nothing else can: from the solar core where fusion occurs, from collapsing stars, from cosmic-ray interactions in the atmosphere, and possibly from dark-matter annihilation or other new physics. They also turned out to have mass, contrary to the original Standard Model, revealed by oscillation: neutrinos change flavour as they travel.
+
+## Oscillation: the central phenomenon
+
+Neutrinos are produced and detected in flavour states — electron, muon, tau — defined by the charged lepton in the weak interaction. But flavour states are mixtures of mass states with slightly different masses, so the components accumulate different phases in flight and the flavour content oscillates with distance L and energy E. In a two-flavour approximation, the probability of flavour change is:
+
+$$ P = sin^2(2θ) sin^2(1.267 Δm^2 L/E) $$
+
+with Δm^2 in eV^2, L in kilometres, E in GeV, and θ the mixing angle. Two mass-squared differences govern observed oscillation: the solar scale, Δm^2 ≈ 7.5 × 10^-5 eV^2, and the atmospheric scale, |Δm^2| ≈ 2.5 × 10^-3 eV^2. For the atmospheric scale and E = 1 GeV, the first oscillation maximum occurs near L ≈ 496 km. Experiments choose baseline and energy so that L/E sits at a maximum for the effect they target: reactor experiments at about 1 km for the mixing angle θ_13, long-baseline accelerator experiments at 295 km or 810 km or a planned 1300 km for atmospheric-scale oscillation and matter effects, and a medium-baseline reactor experiment near 53 km to determine the mass ordering from interference of both scales. Oscillation measures mass differences, not absolute mass; the ordering of the three mass states, the value of the CP-violating phase, and whether neutrinos are their own antiparticles remain open questions driving current programmes.
+
+## Sources and detectors
+
+Neutrino sources divide by energy. Reactors emit electron antineutrinos of a few MeV from fission fragments, detected by inverse beta decay, anti-ν_e + p → e^(+) + n, whose positron annihilation and delayed neutron capture give a distinctive coincidence signature in liquid scintillator. The Sun emits electron neutrinos up to about 15 MeV, detected in water Cherenkov detectors, scintillator, and historically by radiochemical capture. Accelerators make muon-neutrino beams by smashing protons into a target, focusing the resulting pions with magnetic horns, and letting them decay in flight; the beam is mostly muon neutrinos with a small electron-neutrino contamination that must be measured. The atmosphere itself is a source, as cosmic rays produce pions whose decays yield neutrinos of all flavours over baselines from tens to thousands of kilometres. Astrophysical sources — supernovae, active galaxies, gamma-ray bursts — require large detectors watching continuously, since the signal is a brief burst or a diffuse flux.
+
+Detectors compensate for the tiny cross section with mass and purity. Water Cherenkov detectors instrument tens of kilotons of ultra-pure water with thousands of photomultiplier tubes; a charged lepton from a neutrino interaction emits a Cherenkov ring whose shape distinguishes electron-like (fuzzy, showering) from muon-like (sharp) events. A 50 kiloton total mass with 22.5 kilotons fiducial volume is the scale of the largest operating example, buried about 1 km underground to shield cosmic-ray muons. Liquid-argon time projection chambers offer millimetre-scale imaging of interactions, bubble-chamber quality in a modern electronic detector, at kiloton to tens-of-kiloton scale. Liquid scintillator detectors excel at MeV energies with low thresholds and precise energy measurement. Ice and water in natural environments instrument cubic kilometres for high-energy astrophysical neutrinos, using optical sensors frozen into ice or suspended in deep water; at TeV to PeV energies the cross section and muon range grow, so effective volume can exceed instrumented volume. In every case, backgrounds — radioactivity in materials, cosmic-ray muons and their spallation products, atmospheric neutrinos themselves — set the design: depth underground, material screening, veto systems, and fiducial-volume cuts that discard outer layers where external backgrounds enter.
+
+## What experiments measure
+
+A long-baseline experiment measures appearance (muon neutrinos arriving as electron neutrinos) and disappearance (muon neutrinos failing to arrive), as functions of energy, with a near detector characterising the beam before oscillation and a far detector after. Comparing neutrino and antineutrino running probes CP violation: if oscillation probabilities differ beyond matter effects — neutrinos traversing Earth feel an extra potential from electrons in matter, different for antineutrinos — then lepton-sector CP is violated, with implications for why the universe contains matter. Reactor experiments measure θ_13 precisely and, at medium baseline, the mass ordering. Solar and reactor data together pinned the solar parameters. Neutrinoless double beta decay searches, looking for a nuclear decay emitting two electrons and no neutrinos, test whether the neutrino is a Majorana particle; they require tonnes of isotope, extreme radiopurity, and backgrounds below one event per tonne-year. Direct mass measurements from beta-decay endpoints approach sensitivity near 0.2 eV. Each approach attacks a different unknown; together they define the neutrino programme for decades.
+
+> **Misconception:** Neutrino detectors are large because neutrinos are rare. The opposite holds: fluxes are astronomically large, but interaction probability per neutrino is so small that only huge target masses yield events. A second error is picturing oscillation as a neutrino physically transforming at a point; it is interference between mass-state components accumulating phase, which is why probability depends on L/E and why matter, which changes the effective mixing, modifies the pattern.
+
+## Worked examples
+
+**Example 1 — Oscillation phase.** A beam of 0.6 GeV muon neutrinos travels 295 km. With Δm^2 = 2.5 × 10^-3 eV^2, the phase argument is 1.267 × 2.5 × 10^-3 × 295/0.6 ≈ 1.56 radians, essentially π/2. The experiment sits at the first oscillation maximum, where disappearance is greatest and appearance sensitivity is optimal. This is deliberate baseline-energy matching, not coincidence.
+
+**Example 2 — Interaction probability.** Estimate the probability that a GeV neutrino interacts crossing 1 km of water. Target nucleons per cm^2: water density 1 g/cm^3, 10^5 cm path, about 6 × 10^23 nucleons per gram, giving 6 × 10^28 nucleons/cm^2. With cross section 10^-38 cm^2, probability ≈ 6 × 10^-10. Even a kilometre of water is transparent; detectors work because fluxes are immense and running times are years.
+
+**Example 3 — Reactor baseline.** For θ_13 measurement with Δm^2 = 2.5 × 10^-3 eV^2 and antineutrino energy 4 MeV = 0.004 GeV, the first maximum is at L where 1.267 × 2.5 × 10^-3 × L/0.004 = π/2, so L = 1.571 × 0.004/(1.267 × 2.5 × 10^-3) ≈ 1.98 km. Reactor experiments therefore place detectors about 1–2 km from the cores, balancing oscillation phase against flux falling as 1/L^2.
+
+## Exercises
+
+1. Using the oscillation formula, find L/E at first maximum for the solar scale Δm^2 = 7.5 × 10^-5 eV^2, in km/GeV. What baseline suits 4 MeV reactor antineutrinos for this scale?
+2. A detector of 20 kilotons fiducial mass records 10 events per day from a beam. If mass doubles and beam power doubles, what is the new rate, other things equal? What limits this scaling in practice?
+3. Solar neutrino flux at Earth is 6 × 10^10 cm^-2 s^-1. A detector presents 10^6 cm^2 area with interaction probability per neutrino 10^-18 in its volume. Estimate events per day.
+4. Why do long-baseline experiments need near detectors? Name two quantities the near detector constrains.
+5. A supernova emits 10^58 neutrinos; at distance 10 kiloparsecs (3 × 10^22 cm), estimate the flux at Earth and, for a detector with 10^32 target protons and cross section 10^-41 cm^2 at these energies, the number of interactions.
+6. Explain the difference between measuring Δm^2 by oscillation and measuring absolute neutrino mass, and name one method for the latter.
+
+### Solutions
+
+1. First maximum: 1.267 Δm^2 (L/E) = π/2, so L/E = 1.571/(1.267 × 7.5 × 10^-5) ≈ 16,500 km/GeV. For E = 0.004 GeV, L ≈ 66 km. Medium-baseline reactor experiments near 53 km exploit interference near this scale; long-baseline reactor measurements around 180 km historically confirmed solar oscillation with terrestrial antineutrinos.
+2. Rate scales with mass and flux: 10 × 2 × 2 = 40 events per day. Limits include cost, backgrounds scaling with mass and surface, cosmic-ray shielding, photodetector coverage, and systematic uncertainties that stop improving with statistics.
+3. Incident per second: 6 × 10^10 × 10^6 = 6 × 10^16. Interactions per second: 6 × 10^16 × 10^-18 = 0.06 per second, about 5,200 per day before efficiency, energy thresholds, and background cuts. Only the higher-energy part of the solar spectrum is usually detectable above radioactive backgrounds, so recorded rates are far lower.
+4. The near detector measures the unoscillated beam flux, flavour composition, and interaction cross sections on the same target material, cancelling flux and cross-section uncertainties in the far-to-near ratio. Without it, an appearance signal could be beam contamination or a cross-section error.
+5. Flux = 10^58/(4π × (3 × 10^22)^2) = 10^58/(1.13 × 10^46) ≈ 8.8 × 10^11 cm^-2 over the burst. Interactions = flux × targets × cross section = 8.8 × 10^11 × 10^32 × 10^-41 ≈ 880 events. A galactic supernova would give a spectacular burst in large detectors, as the 1987 supernova did with about two dozen events in much smaller detectors.
+6. Oscillation phases depend on differences of squared masses, so oscillation fixes Δm^2 values and mixing but not the overall mass scale or ordering by itself. Absolute mass is probed by beta-decay endpoint kinematics, neutrinoless double beta decay (if Majorana), and cosmological structure formation.
+
+## Essay prompts
+
+1. Neutrino experiments compensate for a tiny cross section with mass, flux, baseline, and purity. Explain how these trade against each other for one reactor, one accelerator, and one astrophysical experiment.
+2. Oscillation proved neutrinos have mass but left ordering, CP phase, and Majorana nature open. Describe how current and planned experiments attack each question and why the answers matter beyond neutrino physics.
