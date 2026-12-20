@@ -1,0 +1,60 @@
+# Topic 8 — Open Questions and How to Read Current Research
+
+The frontiers surveyed in this sprint — quantum gravity, dark matter, dark energy — are the largest open questions in fundamental physics, but not the only ones. This closing topic maps the remaining questions briefly and then turns to method: how research claims are produced, checked, and reported, and how a careful reader evaluates them. The second half is as important as the first. Frontier science arrives as preprints, press releases, and headlines of varying reliability; the ability to grade a claim is the practical skill that keeps contact with the frontier honest.
+
+## A map of open questions
+
+The hierarchy problem asks why the Higgs mass, 125 GeV/c², is so far below the Planck scale, 1.22 × 10¹⁹ GeV/c², when quantum corrections would naturally drag it upward unless cancellations occur. Supersymmetry, compositeness, and other mechanisms were proposed to stabilize it; none is confirmed, and collider null results have pushed the simplest versions to higher masses. The flavour problem asks why fermion masses and mixings take their observed values across three generations. The strong CP problem asks why a parameter of the strong interaction that could be of order one is smaller than about 10⁻¹⁰. Neutrino physics asks for the absolute mass scale, the mass ordering, and whether neutrinos are their own antiparticles — the last testable through neutrinoless double beta decay, not yet observed. The matter–antimatter asymmetry, quantified by a baryon-to-photon ratio near 6 × 10⁻¹⁰, requires physics beyond the Standard Model to generate. Proton decay, predicted by many unification schemes, has not been observed, with lifetime limits beyond 10³⁴ years for the best-searched channel. Inflation, the proposed early exponential expansion, fits CMB data well in its simplest forms while its mechanism and energy scale remain unconfirmed. Each question is precise, quantitative, and attached to experiments that can shrink or resolve it.
+
+Notice the pattern: open questions in mature physics are not vague wonders. They are discrepancies between a measured number and a theoretical expectation, or measured numbers with no derivation, stated sharply enough that progress is recognizable. A claim that cannot say what number it predicts, or what observation would refute it, is not yet a frontier contribution.
+
+## How a claim travels
+
+Research typically appears first as a preprint, posted to a public archive such as arXiv before peer review. A preprint is a claim by its authors, timestamped and open to scrutiny, but not yet vetted. Peer review then checks methods, logic, and presentation through referees chosen by a journal; it catches many errors and certifies that a paper meets community standards, without guaranteeing truth. Independent replication — a different group, ideally with different apparatus or data, obtaining a consistent result — is the strongest ordinary evidence. Press releases and news coverage compress this chain, often dropping uncertainties, caveats, and the distinction between a hint and a discovery. Reading the primary source, or at least its abstract, figures, and stated significance, is the basic defence.
+
+Statistical language needs care. A result quoted at three standard deviations (3σ) has a one-sided false-alarm probability near 0.13 percent under the null hypothesis, before accounting for how many places were searched. Particle physics conventionally requires 5σ for a discovery claim, a one-sided probability near 3 × 10⁻⁷, precisely because 3σ hints frequently evaporate. The look-elsewhere effect formalizes the search penalty: scanning many mass values, channels, or datasets multiplies the chance of a fluctuation somewhere. A local significance quoted without its global counterpart, corrected for trials, overstates the evidence.
+
+Systematic uncertainty is usually the real battleground. Statistical error shrinks with more data as 1/√N; systematic error — calibration, modelling assumptions, selection effects — does not. The Hubble tension persists because two mature methods disagree beyond their stated systematics, implying either an unrecognized systematic or new physics. Mature fields state both errors separately; a claim quoting only statistical error in a systematics-dominated measurement should be discounted accordingly.
+
+## Reading a paper efficiently
+
+A practical order: title and abstract for the claim; figures for the evidence, checking axes, error bars, and whether comparison curves are fits or predictions; the conclusions for stated caveats; then methods for sample selection, blinding, and systematics. Blinding — hiding the signal region or offsetting results until analysis choices are frozen — guards against unconscious tuning toward an expected answer, and its presence is a mark of rigour in precision experiments. Check what was predicted before the data were seen versus fitted afterwards; check whether uncertainties include systematics; check whether the result survives reasonable variations of assumptions, which good papers report as robustness tests. Citation counts and journal prestige are weak proxies; a highly cited paper can be wrong and a correct one obscure. The evidence is in the paper, not around it.
+
+Bayesian and frequentist framings answer different questions: how probable the data are under a hypothesis, versus how probable the hypothesis is given data and prior. Extraordinary claims require strong evidence in either framing, because the prior probability that established physics fails in a specific dramatic way is low — not zero, as every revolution in this sprint's history shows, but low enough that a single 3σ anomaly should move credence modestly, not overturn it.
+
+> **Misconception:** Peer review certifies truth, so a published result can be quoted as fact, while a preprint can be ignored. Peer review is a filter with known failure modes; published results are retracted, corrected, and superseded, and important correct results often circulate as preprints first. The reliable unit is not the venue but the evidence: significance with trials accounted, systematics controlled, independent confirmation. A second misconception is that 3σ means 99.7 percent certain the claim is true. The σ value measures data improbability under a null model, not the probability of the claim, and it ignores priors and the number of searches performed.
+
+## Established versus speculative, as a habit
+
+The labelling discipline used throughout this sprint generalizes. Established: replicated, quantitatively precise, woven into multiple independent lines of evidence. Tentative: single-experiment hints, dataset-dependent fits, tensions awaiting resolution. Speculative: mechanisms without confirming observation, however elegant. Most public confusion about frontiers comes from promoting a claim one tier above its evidence. Most scientific progress comes from the slow, checkable work of moving claims between tiers — in both directions.
+
+## Worked examples
+
+**Example 1 — Look-elsewhere arithmetic.** A search examines 1000 independent mass windows, each with a 0.1 percent false-alarm probability for a 3σ-like fluctuation. The probability of at least one such fluctuation somewhere is 1 − (1 − 0.001)¹⁰⁰⁰ ≈ 1 − e⁻¹ ≈ 0.63. A local 3σ excess in a wide search is therefore more likely than not to occur by chance somewhere in the scan. This is why global significance, not the most exciting window, carries the evidential weight.
+
+**Example 2 — Combining errors.** A measurement reports statistical error 3 units and systematic error 4 units, independent. The total uncertainty is √(3² + 4²) = 5 units. Doubling the dataset reduces the statistical part to about 2.1 units and the total to √(2.1² + 4²) ≈ 4.5 units — a modest gain, because systematics dominate. Knowing which error dominates tells a reader whether more data or better calibration is the path forward.
+
+**Example 3 — Updating on a hint.** Suppose a proposed effect has prior probability 1 percent of being real, and an experiment would produce a 3σ hint with probability 50 percent if the effect is real and 0.13 percent if it is not, ignoring trials. Bayes' rule gives posterior odds = prior odds × likelihood ratio = (0.01/0.99) × (0.50/0.0013) ≈ 0.0101 × 385 ≈ 3.9, a posterior probability near 79 percent. The same hint with a trials factor reducing the likelihood ratio by 100 gives posterior odds near 0.039, about 4 percent. The arithmetic shows why priors and search breadth, not the σ headline, determine what a hint means. The numbers here are illustrative, not a recipe applied mechanically to real claims.
+
+## Exercises
+
+1. A result is quoted at 5σ local significance from a search over 100 independent channels. Explain qualitatively how the global significance differs and why particle physics still uses 5σ as a threshold.
+2. Statistical error is 2 units, systematic error is 6 units. Compute the total error. If data increase ninefold, what is the new total?
+3. The baryon-to-photon ratio is about 6 × 10⁻¹⁰. In words, how many baryons are there per billion photons, and why does a symmetric universe with equal matter and antimatter fail to match observation?
+4. Proton lifetime limits exceed 10³⁴ years for a searched channel, while the universe is about 1.38 × 10¹⁰ years old. A detector monitors 10³⁴ protons for one year. Roughly how many decays are expected if the lifetime is exactly 10³⁴ years? Why are huge detectors needed?
+5. A press release announces a 3.2σ excess as "evidence for new physics" without mentioning trials or systematics. List three questions a careful reader asks before updating credence.
+6. Classify as established, tentative, or speculative: (a) neutrino oscillations; (b) a single experiment's 3σ excess in one channel; (c) inflation's detailed mechanism; (d) the Hubble tension as a measurement discrepancy; (e) dark matter particle identity.
+
+### Solutions
+
+1. Global significance is lower, because 100 channels give 100 chances for a fluctuation; the false-alarm probability grows roughly by the trials factor for small probabilities. The 5σ convention builds in margin so that even after typical trials factors and unrecognized systematics, false discoveries remain rare.
+2. Total = √(4 + 36) = √40 ≈ 6.3 units. Ninefold data divide statistical error by 3, to about 0.67 units; total becomes √(0.44 + 36) ≈ 6.0 units. Systematics dominate, so more data barely help.
+3. About 0.6 baryons per billion photons. A symmetric universe would annihilate matter and antimatter almost completely, leaving a baryon-to-photon ratio many orders of magnitude smaller and essentially no atoms. The observed residue requires an asymmetry-generating mechanism.
+4. Expected decays ≈ number monitored × time/lifetime = 10³⁴ × 1/10³⁴ = 1 per year. Detecting so rare a process requires monitoring enormous numbers of protons, hence detectors with tens of kilotons of material run for years, deep underground to suppress backgrounds.
+5. What is the global significance after trials? What systematic uncertainties are included, and do they dominate? Has any independent experiment or dataset confirmed the excess, and was the analysis blinded or the prediction registered before unblinding? Any of these, unanswered, keeps the claim at hint level.
+6. (a) Established. (b) Tentative at best. (c) Speculative in mechanism, though the inflationary framework fits data. (d) Established as a discrepancy; its cause is tentative. (e) Speculative.
+
+## Essay prompts
+
+1. Choose one open question from this topic and state it quantitatively: the measured number, the expectation or absence of one, and the experiment or observation that could resolve it. Explain what would count as progress short of full resolution.
+2. A headline announces a discovery at 3σ. Write the checklist, with reasons, that separates a hint from a discovery, covering significance, trials, systematics, blinding, and replication. Apply it to one claim from earlier topics in this sprint.
